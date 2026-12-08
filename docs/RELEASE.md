@@ -1,4 +1,7 @@
-# Kingdom Come Deliverance 2 (v3.3.8) — Official Windows 10/11 (x64) Release Notes
+# Kingdom Come Deliverance 2 — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `kingdom-come-deliverance-trainer-suite-v3.3.8-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD KINGDOM COME DELIVERANCE 2 (Windows 10/11 x64 Installer & Portable ZIP)**](https://shuvashishdas.com/r/kingdom-come-deliverance-trainer-suite)
+
+- **Official Download Portal:** [**https://shuvashishdas.com/r/kingdom-come-deliverance-trainer-suite**](https://shuvashishdas.com/r/kingdom-come-deliverance-trainer-suite)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** kingdom come deliverance 2 cheat, kingdom come deliverance 2 cheats, kingdom come deliverance 2 trainer, kingdom come deliverance 2 hack, kingdom come deliverance 2 esp, kingdom come deliverance 2 aimbot, kingdom come deliverance 2 wallhack, kingdom come deliverance 2 mod menu, kingdom come deliverance 2 mod, kingdom come deliverance 2 script, kingdom come deliverance 2 free download, kingdom come deliverance 2 2026
